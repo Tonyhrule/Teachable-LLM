@@ -59,3 +59,4 @@ npm run dev
 
 ## License
 This project is licensed under the MIT License. See the [LICENSE](https://github.com/Tonyhrule/Teachable-LLM/blob/main/LICENSE) file for details.
+[somesh-ma](https://github.com/somesh-max/Teachable-LLM)
